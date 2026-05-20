@@ -1,8 +1,11 @@
 
-:root {
-    --primary: #2563eb;
-    --bg: #f5f5f5;
-    --text: #222;
+#myport{
+    color: rgb(5, 139, 32);
+    align-items: center;
+}
+
+#regno{
+    color: rgb(5, 139, 32);
 }
 
 
@@ -55,7 +58,7 @@ section {
 
 #about img {
     width: 9rem;
-    border-radius: 50%;
+    border-radius: 10%;
     margin: 1rem 0;
 }
 
@@ -132,3 +135,9 @@ footer {
     }
 
 }
+
+/*:root {
+    --primary: #2563eb;
+    --bg: #f5f5f5;
+    --text: #222;
+}*/
